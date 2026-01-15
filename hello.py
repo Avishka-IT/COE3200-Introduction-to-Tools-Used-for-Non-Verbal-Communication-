@@ -1,0 +1,1 @@
+print("Hello, GitHub! This is Avishka's first repository.")
